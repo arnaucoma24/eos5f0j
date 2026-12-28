@@ -15,7 +15,7 @@
       "dataset_role": "none",
       "reason_code": "rules",
       "reason": "CheckMol counts 204 functional group types with explicit chemical rules; nothing fitted.",
-      "evidence": "model/framework/code/main.py: subprocess run of checkmol -p; functional_groups.csv holds feature names, group numbers and codes; checkmol.pas opens only the input molfile (line 10394); the bundled binaries were not rebuilt or run; model/checkpoints holds only .gitkeep",
+      "evidence": "model/framework/code/main.py: subprocess run of checkmol -p; functional_groups.csv holds feature names, group numbers and codes; checkmol.pas opens only the input molfile (line 10394); the bundled x86_64 program was run and opens only the input molecule; model/checkpoints holds only .gitkeep",
       "confidence": "high"
     }
   ],
